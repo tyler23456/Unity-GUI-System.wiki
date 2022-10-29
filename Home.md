@@ -8,3 +8,6 @@
 * the menu is set up to use delegate events such as "OnValueChanged(float value)" to help decouple the GUI system from its business logic.
 
 ![](https://github.com/tyler23456/Unity-GUI-System/blob/main/Menu%20Screenshots/Game7.png)
+
+Video showcasing this project can be viewed by clicking the following link:
+* [https://www.youtube.com/watch?v=sUhlfVxlZAo](https://www.youtube.com/watch?v=sUhlfVxlZAo)
