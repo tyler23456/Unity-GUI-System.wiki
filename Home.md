@@ -1,3 +1,6 @@
+# Video Demonstration of the project:
+* [https://www.youtube.com/watch?v=sUhlfVxlZAo](https://www.youtube.com/watch?v=sUhlfVxlZAo)
+
 # Who can benefit from this:
 * Unity programmers who want to create menu pages procedurally: generating menu pages using code and executing this code during runtime as opposed to setting up UI elements manually in the editor.  This allows a much quicker way to alter the design of the graphics user interface and can also help reduce clutter in the hierarchy window.
 
@@ -8,6 +11,3 @@
 * the menu is set up to use delegate events such as "OnValueChanged(float value)" to help decouple the GUI system from its business logic.
 
 ![](https://github.com/tyler23456/Unity-GUI-System/blob/main/Menu%20Screenshots/Game7.png)
-
-Video showcasing this project can be viewed by clicking the following link:
-* [https://www.youtube.com/watch?v=sUhlfVxlZAo](https://www.youtube.com/watch?v=sUhlfVxlZAo)
