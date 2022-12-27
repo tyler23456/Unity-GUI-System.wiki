@@ -1,4 +1,4 @@
-# Video Demonstration of the project:
+# Video Demonstration of the Project:
 * [https://www.youtube.com/watch?v=sUhlfVxlZAo](https://www.youtube.com/watch?v=sUhlfVxlZAo)
 
 # Who can benefit from this:
